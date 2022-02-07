@@ -1,3 +1,3 @@
 # The RexxUp wiki
 
-[Design]
+[Design](https://github.com/RexxLA/RexxUp/wiki/Design)
